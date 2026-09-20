@@ -92,14 +92,6 @@ Eles ficam no **menu `…`**, no canto superior direito da janela, e cada escolh
 - **Mostrar a atividade do jogo no Discord** — ligado por padrão. Seus amigos
   veem você **jogando Ragnarok Online**, e há quanto tempo.
 
-## Mais de uma conta
-
-O menu **Perfil**, ao lado do `…`, mantém instalações separadas lado a lado —
-cada uma com seu cliente, seus ajustes e seus logins. Use **Novo perfil…** para
-criar outra; o perfil que você já tem se chama **Padrão** e não pode ser
-apagado. Um perfil novo começa vazio, então clique em **Instalar** uma vez
-dentro dele.
-
 ## Se algo der errado
 
 | Problema | O que fazer |

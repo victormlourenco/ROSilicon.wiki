@@ -92,14 +92,6 @@ elección se recuerda.
 - **Mostrar la actividad del juego en Discord** — activado por omisión. Tus
   amigos te ven **jugando a Ragnarok Online**, y desde hace cuánto.
 
-## Más de una cuenta
-
-El menú **Perfil**, junto al `…`, mantiene instalaciones separadas en paralelo —
-cada una con su cliente, sus ajustes y sus cuentas. Usa **Nuevo perfil…** para
-añadir otra; el perfil que ya tienes se llama **Predeterminado** y no se puede
-borrar. Un perfil nuevo empieza vacío, así que pulsa **Instalar** una vez dentro
-de él.
-
 ## Si algo va mal
 
 | Problema | Qué hacer |

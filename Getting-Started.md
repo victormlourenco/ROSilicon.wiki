@@ -89,13 +89,6 @@ remembered.
 - **Show Game Activity in Discord** — on by default. Friends see you
   **Playing Ragnarok Online**, and for how long.
 
-## More than one account
-
-The **Profile** menu, beside `…`, keeps separate installations side by side —
-each with its own game client, settings and logins. Use **New Profile…** to add
-one; the profile you already have is called **Default** and cannot be deleted.
-A new profile starts empty, so press **Install** once inside it.
-
 ## If something goes wrong
 
 | Problem | What to do |
